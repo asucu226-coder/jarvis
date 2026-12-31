@@ -23,7 +23,7 @@ jobs:
           cp App.tsx Jarvis/App.tsx
           cd Jarvis
           npm install
-          npm install react-native-device-info@14.0.4  llama.rn@0.12.9 @dr.pogodin/react-native-fs@2.40.4 
+          npm install react-native-device-info@14.0.4 llama.rn@0.12.9 @dr.pogodin/react-native-fs@2.40.4 
       - name: APK derle
         run: |
           cd Jarvis/android
